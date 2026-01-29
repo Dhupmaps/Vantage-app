@@ -1,0 +1,12 @@
+
+Table: salesorder
+  Columns: ['orderId', 'custId', 'employeeId', 'orderDate', 'requiredDate', 'shippedDate', 'shipperid', 'freight', 'shipName', 'shipAddress', 'shipCity', 'shipRegion', 'shipPostalCode', 'shipCountry']
+
+Table: customer
+  Columns: ['custId', 'companyName', 'contactName', 'contactTitle', 'address', 'city', 'region', 'postalCode', 'country', 'phone', 'mobile', 'email', 'fax']
+
+Table: orderdetail
+  Columns: ['orderDetailId', 'orderId', 'productId', 'unitPrice', 'quantity', 'discount']
+
+Table: shipper
+  Columns: ['shipperId', 'companyName', 'phone']
